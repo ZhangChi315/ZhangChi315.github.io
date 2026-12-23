@@ -15,13 +15,6 @@ document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
 })
 const stars=document.getElementById('star-count')
 if(stars){
- const buttons=document.querySelectorAll('.switcher button')
- buttons.forEach(button=>button.onclick=()=>{
-  buttons.forEach(other=>{
-   other.setAttribute('aria-pressed',String(other===button))
-   document.getElementById(other.getAttribute('aria-controls')).hidden=other!==button
-  })
- })
  const updateStars=async()=>{
   try{
    const response=await fetch('https://api.github.com/repos/BIT-DataLab/Edit-Banana',{referrerPolicy:'no-referrer',credentials:'omit'})
