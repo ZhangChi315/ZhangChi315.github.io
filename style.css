@@ -14,3 +14,8 @@ figcaption{font-size:.92rem;color:#536070;text-align:center;margin:14px 0}
 .equal-note{font-size:.88rem;color:#5b6473;margin-top:4px}
 .detail p:has(.co){margin-bottom:2px}
 .honor{display:inline-block;margin:3px 0 3px 9px;background:#fff2ce;color:#824200;padding:2px 9px;border-radius:4px;font-size:.89rem;font-weight:650;font-style:normal}
+
+.pub-labels{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.pub-labels .honor{margin:0;font-size:.84rem;line-height:1.45;padding:2px 7px;text-wrap:balance}
+.paper-image{display:block;width:100%}
+.paper-image img{margin-inline:auto}
