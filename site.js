@@ -13,3 +13,23 @@ document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
  catch{getSelection().selectAllChildren(pre);b.textContent='Text selected'}
  setTimeout(()=>b.textContent='Copy',2100)
 })
+const stars=document.getElementById('star-count')
+if(stars){
+ const buttons=document.querySelectorAll('.switcher button')
+ buttons.forEach(button=>button.onclick=()=>{
+  buttons.forEach(other=>{
+   other.setAttribute('aria-pressed',String(other===button))
+   document.getElementById(other.getAttribute('aria-controls')).hidden=other!==button
+  })
+ })
+ const updateStars=async()=>{
+  try{
+   const response=await fetch('https://api.github.com/repos/BIT-DataLab/Edit-Banana',{referrerPolicy:'no-referrer',credentials:'omit'})
+   if(!response.ok)return
+   const {stargazers_count:n}=await response.json()
+   if(Number.isSafeInteger(n)&&n>=0)stars.textContent=n.toLocaleString('en-US')
+  }catch{}
+ }
+ if(document.readyState==='complete')updateStars()
+ else window.addEventListener('load',updateStars,{once:true})
+}
