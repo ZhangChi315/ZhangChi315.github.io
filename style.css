@@ -19,3 +19,9 @@ figcaption{font-size:.92rem;color:#536070;text-align:center;margin:14px 0}
 .pub-labels .honor{margin:0;font-size:.84rem;line-height:1.45;padding:2px 7px;white-space:nowrap}
 .paper-image{display:block;width:100%}
 .paper-image img{margin-inline:auto}
+
+#projects{margin-top:32px}#projects h2{padding-bottom:10px;border-bottom:1px solid #dce2e8}
+.project{display:grid;grid-template-columns:max(24%,12rem) minmax(0,1fr);align-items:center;gap:26px;margin-top:20px}
+.project p{margin:6px 0;font-size:1rem}.project .actions a:first-child{color:#175fa4}.example{width:100%}
+@media(max-width:620px){nav a:last-child{display:none}.project{display:block}.example{width:142px;float:right;margin:4px 0 10px 12px}.project .actions{clear:both}.brand{margin-right:auto}}
+@media(max-width:365px){.example{width:116px}nav{gap:8px}}
